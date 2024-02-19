@@ -75,5 +75,5 @@ vh.stop_heating()
 
 vh.disconnect()
 ```
-
+![Using Vaheat class from Notebook](https://github.com/iobataya/pyvaheat/blob/main/images/pyvaheat_Notebook.gif)
 Check other commands are in section 6 in User manual of VAHEAT.
