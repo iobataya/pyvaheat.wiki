@@ -14,7 +14,7 @@ python pyvaheat.py
 ```
 At least one VAHEAT controller should be connected to your PC. The port name is automatically detected. 
 
-[image]
+[![interactive VAHEAT remote control CLI](https://github.com/iobataya/pyvaheat/blob/main/images/pyvaheat_CLI.gif)]
 
 ### Available commands for CLI
 * connect             : Open serial connection.
