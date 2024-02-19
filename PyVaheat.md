@@ -1,5 +1,3 @@
-# Pyvaheat
-
 This is a utility script to use VAHEAT via USB serial communication.  A python script ```pyvaheat.py``` contains a ```Vaheat``` class which wraps serial class. It can be loaded from external script. And it also has interactive command line interface (CLI) program when it runs from a console.
 
 If ```serial``` module hasn't been installed yet, install it by using ```pip```. 
@@ -7,7 +5,7 @@ If ```serial``` module hasn't been installed yet, install it by using ```pip```.
 pip install pyserial
 ```
 
-## Pyvaheat CLI
+# Pyvaheat CLI
 Interactive CLI is useful to connect/disconnect, write and read data via USB serial communication with VAHEAT. Just run the script from console (Command prompt or terminal).
 ```
 python pyvaheat.py
@@ -45,9 +43,15 @@ At least one VAHEAT controller should be connected to your PC. The port name is 
 * quit                : Exit safe
 * help                : Show available commands or docstring of a command
 
-## Vaheat class
-When the script is loaded as module, you can use the wrapper class in your python script. 
+# Vaheat class
+When the script is loaded as module, you can use the wrapper class in your python script. Jupyter notebook would be a quick way to test and prototype your scripts.
+
+![Using Vaheat class from Notebook](https://github.com/iobataya/pyvaheat/blob/main/images/pyvaheat_Notebook.gif)
+
+
+## Simple script
 The simplest way to start heating assuming `pyvaheat.py` is same folder of the script.:
+
 ```
 from pyvaheat import Vaheat
 import time
@@ -75,5 +79,5 @@ vh.stop_heating()
 
 vh.disconnect()
 ```
-![Using Vaheat class from Notebook](https://github.com/iobataya/pyvaheat/blob/main/images/pyvaheat_Notebook.gif)
+
 Check other commands are in section 6 in User manual of VAHEAT.
