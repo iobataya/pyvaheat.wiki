@@ -46,12 +46,34 @@ At least one VAHEAT controller should be connected to your PC. The port name is 
 * help                : Show available commands or docstring of a command
 
 ## Vaheat class
-When the script is loaded as module, you can use the wrapper class in your python script.
-```
+When the script is loaded as module, you can use the wrapper class in your python script. 
+The simplest way to start heating assuming `pyvaheat.py` is same folder of the script.:
+`
 from pyvaheat import Vaheat
-```
+import time
 
+# Instantiate and connect to device.
+vh = Vaheat()
+vh.connect()
 
+# Get info and status
+print(vh.get_info())
+print(vh.get_status())
 
+# Define parameters as dict. The class will convert into JSON string to write.
+conf = {"temperature":45}
 
+# Keylock & start heating
+vh.set_keylock(True)  # Lock buttons of controller.
+vh.start_heating(conf)  # Start heating.
 
+time.sleep(5)
+
+# Unlock keys & stop heating.
+vh.set_keylock(False)  # Unlock buttons of controller.
+vh.stop_heating()
+
+vh.disconnect()
+`
+
+Check other commands are in section 6 in User manual of VAHEAT.
